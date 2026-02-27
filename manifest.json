@@ -1,0 +1,10 @@
+{
+  "Name": "MoneyTracker",
+  "Author": "JasperWang",
+  "Version": "1.0.0",
+  "Description": "Tracks all money changes (income/expenses) with detailed logs. Supports chat commands: !money !today !log !season",
+  "UniqueID": "JasperWang.MoneyTracker",
+  "EntryDll": "MoneyTracker.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}

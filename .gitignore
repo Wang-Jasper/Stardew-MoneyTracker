@@ -1,0 +1,14 @@
+# Build intermediate files
+obj/
+bin/
+
+# Debug symbols
+*.pdb
+
+# Third-party reference DLLs (game & SMAPI)
+lib/
+
+# IDE / user-specific
+*.user
+*.suo
+.vs/
